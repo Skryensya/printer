@@ -13,13 +13,13 @@
 
   <key>ProgramArguments</key>
   <array>
-    <string>/Users/allisonpena/.bun/bin/bun</string>
+    <string>/Users/allison/.bun/bin/bun</string>
     <string>--env-file=/usr/local/etc/printer-agent.env</string>
     <string>apps/agent/src/index.ts</string>
   </array>
 
   <key>WorkingDirectory</key>
-  <string>/Users/allisonpena/dev/allison/printer</string>
+  <string>/Users/allison/code/skryensya/printer</string>
 
   <!-- Start at boot (no login required) -->
   <key>RunAtLoad</key>
